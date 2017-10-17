@@ -1,5 +1,13 @@
 # Welcome to the DIME Analytics Resource Guide!
-- For the DIME Analytics Resource presentation, [click here](cli.re/dimeanalyticsguide).
+
+At DIME Analytics, by identifying, routinizing, and surfacing code and process innovations that research teams are already developing, we believe the research community can:
+
+  1. Improve the rate of knowledge sharing within and across projects; 
+  2. Enable deeper and broader exploration of available data; and 
+  3. Reduce the managerial workload on experts during data collection, analysis, and publication.
+
+We provide (a) support to the project teams at DIME; (b) coordinate trainings, code reviews, and data management teams; and (c) develop flagship software tools and best-practice guides for public release.
+
 - For the DIME Wiki, visit [cli.re/dimewiki](cli.re/dimewiki).
 - For the DIME Analytics Slack channel, visit [cli.re/dimeslack](cli.re/dimeslack).
 - For the ietoolkit page, visit [worldbank.github.io/ietoolkit](https://worldbank.github.io/ietoolkit/).
