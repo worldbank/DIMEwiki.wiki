@@ -1,5 +1,6 @@
 * [Home](https://github.com/worldbank/DIMEwiki/wiki)
 * [Best Practice Guides](https://github.com/worldbank/DIMEwiki/wiki/Best-Practice-Guides)
+* [Code Review](https://github.com/worldbank/DIMEwiki/wiki/Code-Review)
 * [DIME Analytics Presentations](https://github.com/worldbank/DIMEwiki/wiki/DIME-Analytics-Presentations)
 * [STC Hiring Support](https://github.com/worldbank/DIMEwiki/wiki/STC-Hiring-Support)
 * [Survey Support](https://github.com/worldbank/DIMEwiki/wiki/Survey-Support)
