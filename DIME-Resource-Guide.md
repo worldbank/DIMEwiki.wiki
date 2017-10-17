@@ -6,7 +6,7 @@ At DIME Analytics, by identifying, routinizing, and surfacing code and process i
   2. Enable deeper and broader exploration of available data; and 
   3. Reduce the managerial workload on experts during data collection, analysis, and publication.
 
-We provide (a) support to the project teams at DIME; (b) coordinate trainings, code reviews, and data management teams; and (c) develop flagship software tools and best-practice guides for public release.
+We (a) provide support to the project teams at DIME; (b) coordinate trainings, code reviews, and data management teams; and (c) develop flagship software tools and best-practice guides for public release.
 
 - For the DIME Wiki, visit [cli.re/dimewiki](cli.re/dimewiki).
 - For the DIME Analytics Slack channel, visit [cli.re/dimeslack](cli.re/dimeslack).
