@@ -6,7 +6,7 @@ At DIME Analytics, by identifying, routinizing, and surfacing code and process i
   2. Enable deeper and broader exploration of available data; and
   3. Reduce the managerial workload on experts during data collection, analysis, and publication.
 
-We (a) provide support to the project teams at DIME; (b) coordinate trainings, code reviews, and data management teams; and (c) develop flagship software tools and best-practice guides for public release.
+We (a) provide support to the project teams at DIME; (b) coordinate trainings, code reviews, and data management teams; and (c) develop flagship software tools and best-practice guides for public release. For support materials, see the sidebar -->
 
 - For the DIME Wiki, visit [cli.re/dimewiki](cli.re/dimewiki).
 - For the DIME Analytics Slack channel, visit [cli.re/dimeslack](cli.re/dimeslack).
@@ -14,7 +14,3 @@ We (a) provide support to the project teams at DIME; (b) coordinate trainings, c
 - For the Stata Visual Library, visit [worldbank.github.io/Stata-IE-Visual-Library](https://worldbank.github.io/Stata-IE-Visual-Library/).
 - For the WB Stata GitHub, visit [worldbank.github.io/stata](https://worldbank.github.io/stata/).
 
-For support materials, see the sidebar -->
-
-For other requests not answered on this site, email the "DIME Analytics" Group via WB Outlook:
-dimeanalytics_internal_use_only (AT) worldbank (DOT) org
