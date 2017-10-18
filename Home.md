@@ -8,6 +8,7 @@ At DIME Analytics, by identifying, routinizing, and surfacing code and process i
 
 We (a) provide support to the project teams at DIME; (b) coordinate trainings, code reviews, and data management teams; and (c) develop flagship software tools and best-practice guides for public release. For support materials, see the sidebar -->
 
+- This page is located at **[bit.ly/dimeanalytics](http://bit.ly/dimeanalytics)**.
 - For the DIME Wiki, visit [dimewiki.worldbank.org](http://dimewiki.worldbank.org).
 - For the DIME Analytics Slack channel, visit [bit.ly/dimeslack](http://bit.ly/dimeslack).
 - For the ietoolkit page, visit [worldbank.github.io/ietoolkit](https://worldbank.github.io/ietoolkit/).
