@@ -10,7 +10,7 @@ We (a) provide support to the project teams at DIME; (b) coordinate trainings, c
 
 - **This page is located at [bit.ly/dimeanalytics](http://bit.ly/dimeanalytics).**
 - For the DIME Wiki, visit [dimewiki.worldbank.org](http://dimewiki.worldbank.org).
-- For the DIME Analytics Slack channel, visit [bit.ly/dimeslack](http://bit.ly/dimeslack).
+- For the DIME Analytics RA/FC/intern Slack channel, visit [bit.ly/dimeslack](http://bit.ly/dimeslack).
 - For the ietoolkit page, visit [worldbank.github.io/ietoolkit](https://worldbank.github.io/ietoolkit/).
 - For the Stata Visual Library, visit [worldbank.github.io/Stata-IE-Visual-Library](https://worldbank.github.io/Stata-IE-Visual-Library/).
 - For the WB Stata GitHub, visit [worldbank.github.io/stata](https://worldbank.github.io/stata/).
