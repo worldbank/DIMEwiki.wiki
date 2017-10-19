@@ -16,6 +16,5 @@
 * [Code Review and Mentorship](https://github.com/worldbank/DIMEwiki/wiki/Code-Review) 
 * [Trainings](https://github.com/worldbank/DIMEwiki/wiki/Trainings)
 * [STC Hiring Support](https://github.com/worldbank/DIMEwiki/wiki/STC-Hiring-Support)
-
 * [Survey Support](https://github.com/worldbank/DIMEwiki/wiki/Survey-Support)
     
