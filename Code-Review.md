@@ -11,3 +11,13 @@ The project review is conducted by another RA or FC, and people submitting their
 Project code review is currently being piloted, but is expected to happen once a month. Participants will be asked to share their codes with the reviewer on a given date and will have a week to review their assigned project, following a check-list provided by DIME Analytics. 
 
 * If you'd like to submit a project's for the next round of code review, please fill [this form](https://docs.google.com/forms/d/1wVN_8_6pu83fKSEGs_u_HlVn_bJOeUssWe6KmxIXMd8/edit).
+
+# Project code mentorship
+
+If your project requires the development of a reliable and reusable code base for core tasks, we can support the development of the routine with one of your RAs who understands the problem. This can take the form of reading and understanding a publication whose methods you wish to implement, for example, or designing replicable process as part of a project implementation.
+
+Past examples include:
+* [Optimization algorithms](https://github.com/worldbank/stata/tree/master/src/knapsack)
+* [Attrition bounding simulations](https://github.com/worldbank/stata/tree/master/src/manskiBounds)
+* Implementing new estimators in Stata
+* Spatial clustering commands
