@@ -1,4 +1,4 @@
-# Welcome to the DIME Analytics Resource Guide!
+# Welcome to the DIME Analytics Resource Guide at [bit.ly/dimeanalytics](http://bit.ly/dimeanalytics)!
 
 At DIME Analytics, by identifying, routinizing, and surfacing code and process innovations that research teams are already developing, we believe the research community can:
 
@@ -6,12 +6,4 @@ At DIME Analytics, by identifying, routinizing, and surfacing code and process i
   2. Enable deeper and broader exploration of available data; and
   3. Reduce the managerial workload on experts during data collection, analysis, and publication.
 
-We (a) provide support to the project teams at DIME; (b) coordinate trainings, code reviews, and data management teams; and (c) develop flagship software tools and best-practice guides for public release. For support materials, see the sidebar -->
-
-**This page is located at [bit.ly/dimeanalytics](http://bit.ly/dimeanalytics).**
-- [DIME Wiki](http://dimewiki.worldbank.org)
-- [RA/FC/intern Slack](http://bit.ly/dimeslack)
-- [ietoolkit](https://worldbank.github.io/ietoolkit/)
-- [Stata Visual Library](https://worldbank.github.io/Stata-IE-Visual-Library/)
-- [WB Stata GitHub](https://worldbank.github.io/stata/)
-- [DIME LaTeX Templates](https://github.com/worldbank/DIME-LaTeX-Templates)
+We (a) provide support to the project teams at DIME; (b) coordinate trainings, code reviews, and data management teams; and (c) develop flagship software tools and best-practice guides for public release. All materials can be found in the sidebar.
