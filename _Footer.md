@@ -1,1 +1,1 @@
-For requests not answered on this site, email the "DIME Analytics" Group via WB Outlook: dimeanalytics_internal_use_only (AT) worldbank (DOT) org
+This site is located at  at [bit.ly/dimeanalytics](http://bit.ly/dimeanalytics). For requests not answered on this site, email the "DIME Analytics" Group via WB Outlook: dimeanalytics_internal_use_only (AT) worldbank (DOT) org
