@@ -19,8 +19,8 @@ This training will explore some basic features of GitHub and present a workflow 
 Overview of DIME's standards and best practices for (1) organizing folders and do-files, and (2) cleaning survey data. This training is part of the onboarding of new Research Assistants, but other staff are welcome to join. It is longer than and not as exercise-focused as other trainings, as it is supposed to give incoming staff a general idea of how to organize their work, but it is extremely relevant.
 
 # In development
-## R 1: Basics of R
-## GIS
+### R 1: Basics of R
+### GIS
 
 # The training you want is not listed? 
 * Click [here](https://docs.google.com/forms/d/e/1FAIpQLSf74ztS8Mhxy7MEBWzlQO6UGSTlRenBZuM64d1hDQXgOvfJ4g/viewform) and ask us for it
