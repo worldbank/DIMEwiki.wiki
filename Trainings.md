@@ -4,6 +4,10 @@
 * [June 2016](https://www.dropbox.com/sh/5fqavx153hsbwgg/AACy_2id08W-w1GXjGdHvyaHa?dl=0)
 
 # Upcoming
+Below you can find links to training sessions that will be happening in the next few weeks. They will be held if at least five people sign up on the doodle links and can accommodate up to 10 people, depending on the content. 
+
+Field coordinators are welcome to sign up, and we will arrange WebEx connection. If there are more people signed up then slots, we will schedule another session.
+
 ### LaTeX 1: Importing tables and figures - [Doodle link](https://doodle.com/poll/irwfi9xtvibsea2s)
 
 This training is an introduction to the concepts needed to create a LaTeX document with tables and figures created, for example, Stata or R. 
