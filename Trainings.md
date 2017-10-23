@@ -6,7 +6,7 @@
 # Upcoming
 Below you can find links to training sessions that will be happening in the next few weeks. They will be held if at least five people sign up on the doodle links and can accommodate up to 10 people, depending on the content. 
 
-Field coordinators are welcome to sign up, and we will arrange WebEx connection. If there are more people signed up then slots, we will schedule another session.
+Field coordinators are welcome to sign up, and we will arrange WebEx connection. If there are more people signed up then slots, we will try to schedule another session as soon as possible.
 
 ## LaTeX 1: Importing tables and figures - [Doodle link](https://doodle.com/poll/irwfi9xtvibsea2s)
 
