@@ -2,7 +2,7 @@
 
 **Resources**
 * [Best Practice Guides](https://github.com/worldbank/DIMEwiki/wiki/Best-Practice-Guides)
-* [DIME Analytics Presentations](https://github.com/worldbank/DIMEwiki/wiki/DIME-Analytics-Presentations)
+* [DIME Analytics Presentations](https://showcase.dropbox.com/s/DIME-Analytics-Presentations-wa5moBAarqi6Jum3s36aZ)
 * [DIME Wiki](http://dimewiki.worldbank.org)
 * [RA/FC/intern Slack](http://bit.ly/dimeslack)
 
