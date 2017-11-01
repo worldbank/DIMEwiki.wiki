@@ -28,7 +28,7 @@ Click `Clone or download` on your repo's main page, then `Open in Desktop` and `
 
 As a general rule, only text files should be stored in GitHub. That includes, for example, `.do`, `.csv`, `.txt` `.tex` and `.R`. Binary files such as `.pdf`, `.xls` and `.png` don't have support for the version control feature, so it's best to keep them only in your Dropbox folder. They are ignored by our template .gitignore, and if you need to upload _final_ versions of images and other ignored formats, for example for a replication folder, you should upload them manually using the browser.
 
-Please note that _no personally identifiable information should be uploaded to GitHub_. That includes codes saying "Jone Doe wasn't present for the interview", so check your codes for that sort of comment and make sure to _never_ upload any identified data set.
+Please note that _no personally identifiable information should ever be uploaded to GitHub_. That includes codes saying "Jone Doe wasn't present for the interview", so check your codes for that sort of comment and make sure to _never_ upload any identified data set.
 
 #### 7. Copy your folder from Dropbox to GitHub
 
