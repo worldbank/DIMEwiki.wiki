@@ -5,6 +5,7 @@
 * [DIME Analytics Presentations](https://showcase.dropbox.com/s/DIME-Analytics-Presentations-wa5moBAarqi6Jum3s36aZ)
 * [DIME Wiki](http://dimewiki.worldbank.org)
 * [RA/FC/intern Slack](http://bit.ly/dimeslack)
+* [GitHub set up](https://github.com/worldbank/DIMEwiki/wiki/GitHub-set-up#1-create-a-github-account)
 
 **Repositories**
 * [ietoolkit](https://worldbank.github.io/ietoolkit/)
