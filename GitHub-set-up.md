@@ -20,4 +20,20 @@ You should be ready to tell them if you want a public or private repository. If 
 
 #### 5. Clone the GitHub repo to your computer
 
-Click <Clone or download> on your repo's main page, then <Open in Desktop> and <Allow>.
+Click `Clone or download` on your repo's main page, then `Open in Desktop' and `Allow'. It's best practice to have your GitHub folder on your local computer, not in Dropbox, and sync changes using GitHub. If you insist on having this folder on Dropbox, please get in touch with the Data Coordinators to discuss the details on how to do it.
+
+#### 6. Configure .gitignore
+
+.gitignore tells GitHub desktop which files in your local computer should be pushed to the cloud. You can find a template .gitignore [here](https://github.com/worldbank/DIMEwiki/blob/master/Topics/GitHub/gitignore_template.txt). Download it and save it in your repository's folder under the name `.gitignore', _not_ gitignore.txt. This template assumes your repository has the folder structure created by `iefolder', but you can adapt it.
+
+As a general rule, only text files should be stored in GitHub. That includes, for example, `.do', `.csv', `.txt' `.tex' and `.R'. Binary files such as `.pdf', `.xls' and `.png' don't have support for the version control feature, so it's best to keep them only in your Dropbox folder. They are ignored by our template .gitignore, and if you need to upload _final_ versions of images and other ignored formats, for example for a replication folder, you should upload them manually using the browser.
+
+Please note that _no personally identifiable information should be uploaded to GitHub_. That includes codes saying "Jone Doe wasn't present for the interview", so check your codes for that sort of comment and make sure to _never_ upload any identified data set.
+
+#### 7. Copy your folder from Dropbox to GitHub
+
+Copy only your DataWork folder, or equivalent, to the local GitHub folder and commit it to GitHub. This is the only time you will make a commit directly to the master branch.
+
+Your entire folder structure should be visible on GitHub, even if the files inside a folder are not on the cloud. This will allow collaborators to replicate your code without getting errors for non-existing paths. To make sure all folders are loaded, you can use [ietoolkit](https://github.com/worldbank/ietoolkit)'s `iegitaddmd'.
+
+#### You're all set. Write an awesome code!
