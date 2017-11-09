@@ -8,7 +8,7 @@
 * ["Speaking Stata"](http://www.stata-journal.com/sjsearch.html?choice=keyword&q=speaking)
 * [SurveyCTO Help Library](https://www.surveycto.com/support/video-library.html)
 * [RA/FC/intern Slack](http://bit.ly/dimeslack)
-* [GitHub set up](https://github.com/worldbank/DIMEwiki/wiki/GitHub-set-up#1-create-a-github-account)
+* [GitHub setup](https://github.com/worldbank/DIMEwiki/wiki/GitHub-set-up#1-create-a-github-account)
 
 **Repositories**
 * [ietoolkit](https://worldbank.github.io/ietoolkit/)
