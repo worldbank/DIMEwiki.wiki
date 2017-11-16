@@ -5,6 +5,7 @@
 * [World Bank GitHub](http://www.github.com/worldbank)
 * [Best Practice Guides](https://github.com/worldbank/DIMEwiki/wiki/Best-Practice-Guides)
 * [DIME Analytics Presentations](https://showcase.dropbox.com/s/DIME-Analytics-Presentations-wa5moBAarqi6Jum3s36aZ)
+* [Stata Data Management Video Library](https://blog.stata.com/2017/11/15/data-management-made-easy/)
 * ["Speaking Stata"](http://www.stata-journal.com/sjsearch.html?choice=keyword&q=speaking)
 * [SurveyCTO Help Library](https://www.surveycto.com/support/video-library.html)
 * [RA/FC/intern Slack](http://bit.ly/dimeslack)
