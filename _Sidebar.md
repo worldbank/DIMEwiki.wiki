@@ -12,7 +12,8 @@
 * [WB GitHub Guide](https://github.com/worldbank/DIMEwiki/wiki/GitHub-set-up#1-create-a-github-account)
 
 **Repositories**
-* [ietoolkit](https://worldbank.github.io/ietoolkit/)
+* [IE Toolkit](https://worldbank.github.io/ietoolkit/)
+* [DIA Toolkit](https://worldbank.github.io/dia-toolkit/)
 * [Stata Visual Library](https://worldbank.github.io/Stata-IE-Visual-Library/)
 * [WB Stata GitHub](https://worldbank.github.io/stata/)
 * [DIME LaTeX Templates](https://github.com/worldbank/DIME-LaTeX-Templates)
