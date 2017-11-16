@@ -13,7 +13,7 @@
 
 **Repositories**
 * [IE Toolkit](https://worldbank.github.io/ietoolkit/)
-* [DIA Toolkit](https://worldbank.github.io/dia-toolkit/)
+* [DIA Toolkit](https://worldbank.github.io/DIA-toolkit/)
 * [Stata Visual Library](https://worldbank.github.io/Stata-IE-Visual-Library/)
 * [WB Stata GitHub](https://worldbank.github.io/stata/)
 * [DIME LaTeX Templates](https://github.com/worldbank/DIME-LaTeX-Templates)
