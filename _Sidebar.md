@@ -6,6 +6,13 @@
 * [Hiring and Onboarding](https://github.com/worldbank/DIMEwiki/wiki/STC-Hiring-Support)
 * [Survey Support](https://github.com/worldbank/DIMEwiki/wiki/Survey-Support)
 
+**Repositories**
+* [IE Toolkit](https://worldbank.github.io/ietoolkit/)
+* [DIA Toolkit](https://worldbank.github.io/DIA-toolkit/)
+* [Stata Visual Library](https://worldbank.github.io/Stata-IE-Visual-Library/)
+* [WB Stata GitHub](https://worldbank.github.io/stata/)
+* [DIME LaTeX Templates](https://github.com/worldbank/DIME-LaTeX-Templates)
+
 **Resources**
 * [DIME Wiki](http://dimewiki.worldbank.org)
 * [World Bank GitHub](http://www.github.com/worldbank)
@@ -17,11 +24,5 @@
 * [RA/FC/intern Slack](http://bit.ly/dimeslack)
 * [WB GitHub Guide](https://github.com/worldbank/DIMEwiki/wiki/GitHub-set-up#1-create-a-github-account)
 
-**Repositories**
-* [IE Toolkit](https://worldbank.github.io/ietoolkit/)
-* [DIA Toolkit](https://worldbank.github.io/DIA-toolkit/)
-* [Stata Visual Library](https://worldbank.github.io/Stata-IE-Visual-Library/)
-* [WB Stata GitHub](https://worldbank.github.io/stata/)
-* [DIME LaTeX Templates](https://github.com/worldbank/DIME-LaTeX-Templates)
 
     
