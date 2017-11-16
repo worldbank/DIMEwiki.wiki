@@ -1,5 +1,11 @@
 [Home](https://github.com/worldbank/DIMEwiki/wiki)
 
+**Services**
+* [Code Review and Mentorship](https://github.com/worldbank/DIMEwiki/wiki/Code-Review) 
+* [Trainings](https://github.com/worldbank/DIMEwiki/wiki/Trainings)
+* [Hiring and Onboarding](https://github.com/worldbank/DIMEwiki/wiki/STC-Hiring-Support)
+* [Survey Support](https://github.com/worldbank/DIMEwiki/wiki/Survey-Support)
+
 **Resources**
 * [DIME Wiki](http://dimewiki.worldbank.org)
 * [World Bank GitHub](http://www.github.com/worldbank)
@@ -18,9 +24,4 @@
 * [WB Stata GitHub](https://worldbank.github.io/stata/)
 * [DIME LaTeX Templates](https://github.com/worldbank/DIME-LaTeX-Templates)
 
-**Services**
-* [Code Review and Mentorship](https://github.com/worldbank/DIMEwiki/wiki/Code-Review) 
-* [Trainings](https://github.com/worldbank/DIMEwiki/wiki/Trainings)
-* [STC Hiring Support](https://github.com/worldbank/DIMEwiki/wiki/STC-Hiring-Support)
-* [Survey Support](https://github.com/worldbank/DIMEwiki/wiki/Survey-Support)
     
