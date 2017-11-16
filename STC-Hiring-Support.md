@@ -15,4 +15,7 @@ If you'll be applying Stata tests for your candidates, here's what you should do
 
 Once you've hired a research assistant or field coordinator:
 
-1. 
+1. Contact DIME Analytics to add them to the roster, mailing lists, and Slack channel.
+1. DIME Analytics will also ensure they have working software on their personal or WB computer, and assign them an email address and other resources as needed. If your work requires specialized software, request it for them at this time.
+1. Schedule a time for them to meet DIME Analytics for an initial code review and onboarding.
+1. Have them 
