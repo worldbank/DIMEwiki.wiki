@@ -10,3 +10,9 @@ If you'll be applying Stata tests for your candidates, here's what you should do
 1. As the candidates return materials to you, place them in that Dropbox folder and save each candidate's solutions in a subfolder with their name as the title.
 4. When all candidates complete the test, share the containing folder with [Ben's Gmail address](mailto:bbdaniels@gmail.com).
 5. If any candidate wants to take the test in another statistical software, talk to the Data Coordinators to check what are the options.
+
+# Onboarding
+
+Once you've hired a research assistant or field coordinator:
+
+1. 
