@@ -1,5 +1,7 @@
 # Welcome to the DIME Analytics Resource Guide!
 
+If you are a new hire, please visit the [Quick Start](https://github.com/worldbank/DIMEwiki/wiki/New-Hire-Quick-Start-Guide) page.
+
 At DIME Analytics, by identifying, routinizing, and surfacing code and process innovations that research teams are already developing, we believe the research community can:
 
   1. Improve the rate of knowledge sharing within and across projects;
