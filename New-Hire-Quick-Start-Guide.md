@@ -6,6 +6,7 @@
     1. myspam
     1. travel
     1. eservicesnew
+    1. furl
 1. Google "world bank webmail" on your personal computer to find the external webmail login page
     1. You need an RSA token to access this: ask about acquiring this
 1. Find out if you are expected to travel for work at any time. If so, apply for an LP passport right away
