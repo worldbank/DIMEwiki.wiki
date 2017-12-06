@@ -16,11 +16,12 @@ New hires should complete the following administrative items. Note that this lis
 1. Find out if you are expected to travel for work at any time. If so, apply for an LP passport right away
     1. Forms at this link
     1. Your supervisor should complete this form letter
-1. Join the gym if you like
-1. Get health insurance if you need
-1. Passport photos
-1. Business cards
-1. Mail center
-1. Library
-1. Health clinic/travel vaccines
+1. Other on-site resources:
+    1. Join the gym if you like
+    1. Get health insurance if you need
+    1. Passport photos
+    1. Business cards
+    1. Mail center
+    1. Library
+    1. Health clinic/travel vaccines
 
