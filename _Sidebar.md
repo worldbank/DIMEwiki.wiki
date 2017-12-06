@@ -2,9 +2,9 @@
 
 **Services**
 * [New Hire Quick Start](https://github.com/worldbank/DIMEwiki/wiki/New-Hire-Quick-Start-Guide)
+* [Stata Test and Onboarding](https://github.com/worldbank/DIMEwiki/wiki/STC-Hiring-Support)
 * [Code Review and Mentorship](https://github.com/worldbank/DIMEwiki/wiki/Code-Review) 
 * [Trainings](https://github.com/worldbank/DIMEwiki/wiki/Trainings)
-* [Stata Test and Onboarding](https://github.com/worldbank/DIMEwiki/wiki/STC-Hiring-Support)
 * [Survey Support](https://github.com/worldbank/DIMEwiki/wiki/Survey-Support)
 
 **Repositories**
