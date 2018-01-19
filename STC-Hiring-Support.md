@@ -2,7 +2,7 @@
 * [Step-by-step guide](https://www.dropbox.com/s/ki44q4hup3otxtv/DIME%20Analytics%20-%20STC%20Hire%20Support.pdf?dl=0)
 * [TOR Template](https://www.dropbox.com/s/0y8dnk91cdc1hje/FC%20TOR%20Template.docx?dl=0)
 
-# How to Have Candidates Complete the Hiring Test
+# How to Administer the Hiring Test
 
 To have DIME Analytics review technical qualifications for your candidates:
 1. On the date set for each candidate's Stata test, send them [this e-mail](https://www.dropbox.com/s/d8ijzffm71wtjo8/StataTestEmail.txt?dl=0) and [this attachment](https://www.dropbox.com/s/nwngaqv7w9q93eo/DIME%20Stata%20PreTest.pdf?dl=0).
