@@ -1,6 +1,6 @@
 # Code review assignment
 
-On the first day of code review week, participants will be informed about the projects they will review and the reviewers of the projects they submitted. They should then give the reviewers access to the codes and discuss any ad hoc details about their projects. Participants will have a week to return the reviewed code to the authors. Code review is expected to require around half a day of work from reviewers.
+On the first day of code review week, participants will be informed about the projects they will review and the reviewers of the projects they submitted. They should then give the reviewers access to the codes and discuss any ad hoc details about their projects. Participants will have a week to return the reviewed code to the authors.
 
 # Setting up for code review
 
