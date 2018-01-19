@@ -4,7 +4,7 @@ The pre-publication review is conducted by one Data Coordinator and one other re
 
 # Project code review
 
-It is also possible to request a review of a Research Assistant or Field Coordinator's code during the development of a project. This is recommended when a project mileston
+It is also possible to request a review of a Research Assistant or Field Coordinator's code during the development of a project. This is recommended when a project milestone is reached, such as
 - **Handing over a project**
 - Finishing code for sampling and/or randomization
 - Finishing the cleaning of a round of data collection
