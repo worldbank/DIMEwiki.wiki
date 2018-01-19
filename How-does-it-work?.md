@@ -11,6 +11,6 @@ Code authors should share with the reviewers either a folder or a GitHub repo co
 
 # Guidelines for reviewing code
 
-We've put together some guidelines on what to look for and what to prioritize when reviewing code. Use this file to document your suggestions.  There are different ways to document issues found and make comments, depending on what platform you’re using. Just remember to list all the issues, comments and recommendations you might have, even if they’re not detailed and more details are commented directly in the code. Once you're done reviewing the code, let the code writer know and send “Code Review - MM/YY” and the filled checklist to the data coordinator. These files will be used to understand common issues that come up and identify if any trainings are needed. 
+We've put together some guidelines on what to look for and what to prioritize when reviewing code. Use this file to document your suggestions.  There are different ways to document issues found and make comments, depending on what platform you’re using. Just remember to list all the issues, comments and recommendations you might have, even if they’re not detailed and more details are commented directly in the code. Once you're done reviewing the code, send the filled form to the code writer and the data coordinator. These files will be used to understand common issues that come up and identify if any trainings are needed. 
 
 ### [Download code review form](https://www.dropbox.com/s/0a8bjpzab84e0ra/Code%20review%20template%20form.xlsx?dl=0)
