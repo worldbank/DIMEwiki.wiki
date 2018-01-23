@@ -12,15 +12,15 @@
     * [GitHub Setup](https://github.com/worldbank/DIMEwiki/wiki/GitHub-set-up#1-create-a-github-account)
 * [ietoolkit](https://worldbank.github.io/ietoolkit/)
 * [DIA Toolkit](https://worldbank.github.io/DIA-toolkit/)
-* [DIME LaTeX Templates](https://github.com/worldbank/DIME-LaTeX-Templates)
+* [LaTeX Templates](https://github.com/worldbank/DIME-LaTeX-Templates)
 * [Stata Visual Library](https://worldbank.github.io/Stata-IE-Visual-Library/)
 * [WB Stata GitHub](https://worldbank.github.io/stata/)
 
 **DIME Resources**
 * [DIME Wiki](http://dimewiki.worldbank.org)
 * [RA/FC/intern Slack](http://bit.ly/dimeslack)
-* [DIME Best Practice Guides](https://github.com/worldbank/DIMEwiki/wiki/Best-Practice-Guides)
-* [DIME Analytics Presentations](https://showcase.dropbox.com/s/DIME-Analytics-Presentations-wa5moBAarqi6Jum3s36aZ)
+* [Best Practice Guides](https://github.com/worldbank/DIMEwiki/wiki/Best-Practice-Guides)
+* [Analytics Presentations](https://showcase.dropbox.com/s/DIME-Analytics-Presentations-wa5moBAarqi6Jum3s36aZ)
 
 **External Resources**
 * [Stata Video Library](https://blog.stata.com/2017/11/15/data-management-made-easy/)
