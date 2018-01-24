@@ -27,6 +27,7 @@
 * [Stata Video Library](https://blog.stata.com/2017/11/15/data-management-made-easy/)
 * [Speaking Stata Library](http://www.stata-journal.com/sjsearch.html?choice=keyword&q=speaking)
 * [SurveyCTO Help Library](https://www.surveycto.com/support/video-library.html)
+* [EGAP Methods Guides](http://egap.org/list-methods-guides)
 
 
     
