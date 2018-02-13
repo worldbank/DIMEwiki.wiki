@@ -3,7 +3,7 @@ New hires should complete the following:
 1. Bookmark the main page (bit.ly/dimeanalytics)
 1. Get a WB email account and seating assignment from Mrijan
 1. Schedule an onboarding and code review with Ben and Luiza
-1. Get any software you need (Stata) on your Bank or personal computer
+1. Get any software you need (Stata, R, GIS, etc) on your Bank or personal computer
 1. Join the Slack channel (bit.ly/dimeslack)
 1. Subscribe your WB email to the DIME Analytics Weekly newsletter (https://tinyletter.com/dimeweekly)
 1. Fill your availability for the group training/onboarding session
