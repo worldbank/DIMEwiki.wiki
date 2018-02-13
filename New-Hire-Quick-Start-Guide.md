@@ -8,7 +8,7 @@ New hires should complete the following:
 1. Subscribe your WB email to the DIME Analytics Weekly newsletter (https://tinyletter.com/dimeweekly)
 1. Fill your availability for the group training/onboarding session
 1. Ask for help!
-1. Create a GitHub account and join the GitHub group (instructions)
+1. Create a GitHub account and join the GitHub group ([instructions](https://github.com/worldbank/DIMEwiki/wiki/GitHub-set-up#1-create-a-github-account))
 1. Type "strequest" into the browser window on your Bank computer for the payment process (ask for help if needed - you will not get paid automatically!) This is called a "FURL" and it's a shortcode for internal resources. Others are:
     1. myspam
     1. travel
@@ -18,8 +18,6 @@ New hires should complete the following:
 1. Google "world bank webmail" on your personal computer to find the external webmail login page
     1. You need an RSA token to access this: ask about acquiring this
 1. Find out if you are expected to travel for work at any time. If so, apply for an LP passport right away
-    1. Forms at this link
-    1. Your supervisor should complete this form letter
 1. Other on-site resources:
     1. Join the gym if you like
     1. Get health insurance if you need
