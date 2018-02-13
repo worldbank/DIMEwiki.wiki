@@ -1,4 +1,4 @@
-New hires should complete the following administrative items. Note that this list is in progress and may not be applicable or properly linked at the moment.
+New hires should complete the following:
 
 1. Bookmark the main page (bit.ly/dimeanalytics)
 1. Get a WB email account and seating assignment from Mrijan
