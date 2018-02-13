@@ -15,9 +15,9 @@ New hires should complete the following:
     1. eservicesnew
     1. furl
 1. Ask for help!
-1. Google "world bank webmail" on your personal computer to find the external webmail login page
-    1. You need an RSA token to access this: ask about acquiring this
-1. Find out if you are expected to travel for work at any time. If so, apply for an LP passport right away
+1. Google "world bank webmail" on your personal computer to find the external webmail login 
+    1. You need an RSA token to access this
+1. Find out if you are expected to travel for work at any time. If so, apply for an LP passport
 1. Other on-site resources:
     1. Join the gym if you like
     1. Get health insurance if you need
