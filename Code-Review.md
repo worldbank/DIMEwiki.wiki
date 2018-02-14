@@ -1,3 +1,14 @@
 # Pre-publication code review
 
-The pre-publication review is conducted by one Data Coordinator and one other reviewer who was not involved in the project in question. Its goal is to make sure that papers created by DIME are reproducible, and it is done as part of the publication process.
+When you submit a working paper for internal review, DIME Analytics will support review and release of the reproduction data and code via the [World Bank GitHub](https://github.com/worldbank). The goal is to ensure that working papers by DIME are fully reproducible. To complete this review, please submit the following to [DIME Analytics](mailto:dimeanalytics_internal_use_only@worldbank.org):
+
+1. The working paper submission, including tables and figures
+1. The directory that reproduces the results exactly, including:
+    1. The master do-file
+    1. All dofiles required to produce results
+    1. The data required to produce the results
+    1. The LaTeX file that compiles the tables and figures if applicable (otherwise, the order of the tables and figures should be obvious from the way they are named and organized)
+
+DIME Analytics will edit *only* the top-level directory global in the master do-file and run it to reproduce the results. We will return a list of errors if any occur, as well as general suggestions for code improvements and places where existing programs can save time and effort for your future work.
+
+Then, we will organize a "constructed release" on GitHub ([example](https://github.com/qutubproject/bmjgh2017)). 
