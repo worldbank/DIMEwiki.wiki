@@ -11,4 +11,4 @@ When you submit a working paper for internal review, DIME Analytics will support
 
 DIME Analytics will edit *only* the top-level directory global in the master do-file and run it to reproduce the results. We will return a list of errors if any occur, as well as general suggestions for code improvements and places where existing programs can save time and effort for your future work.
 
-Then, we will organize a "constructed release" on GitHub ([example](https://github.com/qutubproject/bmjgh2017)). 
+Then, we will organize a public release repository on GitHub ([example](https://github.com/qutubproject/bmjgh2017)). This will contain all the files needed to reproduce the results, including a stripped version of the datasets you provide (using [saveopendata](https://github.com/worldbank/stata/blob/6dd3d5dfb62b2fb95dd4ab57598b8de75298da75/dev/openstatakit/saveopendata.ado)).
