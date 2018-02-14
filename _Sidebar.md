@@ -3,7 +3,8 @@
 **Services**
 * [DIME Hiring Test](https://github.com/worldbank/DIMEwiki/wiki/STC-Hiring-Support)
 * [New Hire Quick Start](https://github.com/worldbank/DIMEwiki/wiki/New-Hire-Quick-Start-Guide)
-* [Code Review and Mentorship](https://github.com/worldbank/DIMEwiki/wiki/Code-Review) 
+* [Pre-Publication Code Review](https://github.com/worldbank/DIMEwiki/wiki/Code-Review) 
+* [Peer Code Review](https://github.com/worldbank/DIMEwiki/wiki/Peer-Code-Review) 
 * [Trainings](https://github.com/worldbank/DIMEwiki/wiki/Trainings)
 * [Survey Support](https://github.com/worldbank/DIMEwiki/wiki/Survey-Support)
 
