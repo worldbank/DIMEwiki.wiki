@@ -25,6 +25,8 @@
 
 **External Resources**
 * [SSC Stata Commands](https://ideas.repec.org/s/boc/bocode.html)
+* [UCLA Stata Tutorials](https://stats.idre.ucla.edu/stata/modules/)
+    * [UCLA Visual Library](https://stats.idre.ucla.edu/stata/modules/graph8/twoway/)
 * [Stata Video Library](https://blog.stata.com/2017/11/15/data-management-made-easy/)
 * [Speaking Stata Library](http://www.stata-journal.com/sjsearch.html?choice=keyword&q=speaking)
 * [SurveyCTO Help Library](https://www.surveycto.com/support/video-library.html)
