@@ -24,6 +24,7 @@
 * [Best Practice Guides](https://github.com/worldbank/DIMEwiki/wiki/Best-Practice-Guides)
 
 **External Resources**
+* [Printable Stata Cheat Sheets] (https://geocenter.github.io/StataTraining/portfolio/01_resource/)
 * [SSC Stata Commands](https://ideas.repec.org/s/boc/bocode.html)
 * [UCLA Stata Tutorials](https://stats.idre.ucla.edu/stata/modules/)
     * [UCLA Visual Library](https://stats.idre.ucla.edu/stata/modules/graph8/twoway/)
