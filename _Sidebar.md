@@ -21,7 +21,7 @@
 * [DIME Wiki](http://dimewiki.worldbank.org)
 * [RA/FC/intern Slack](http://bit.ly/dimeslack)
 * [Analytics Presentations](https://showcase.dropbox.com/s/DIME-Analytics-Presentations-wa5moBAarqi6Jum3s36aZ)
-* [Best Practice Guides](https://github.com/worldbank/DIMEwiki/wiki/Best-Practice-Guides)
+* [Best Practice Guides](https://showcase.dropbox.com/s/DIME-Best-Practices-Training-FG2MFPveB6kA57Ui3gIwL)
 
 **External Resources**
 * [Stata Cheat Sheets](https://geocenter.github.io/StataTraining/portfolio/01_resource/)
