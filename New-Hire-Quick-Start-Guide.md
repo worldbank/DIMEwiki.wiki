@@ -1,6 +1,6 @@
 New hires should complete the following:
 
-1. Bookmark the main page (bit.ly/dimeanalytics)
+1. Bookmark the main page ([bit.ly/dimeanalytics](bit.ly/dimeanalytics))
 1. Get a WB email account and seating assignment from Mrijan
 1. Schedule an onboarding and code review with Ben and Luiza
 1. Get any software you need (Stata, R, GIS, etc) on your Bank or personal computer
@@ -26,4 +26,3 @@ New hires should complete the following:
     1. Mail center with great international rates
     1. Library
     1. Health clinic/travel vaccines
-
