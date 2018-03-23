@@ -9,6 +9,12 @@
 * [Trainings](https://github.com/worldbank/DIMEwiki/wiki/Trainings)
 * [Survey Support](https://github.com/worldbank/DIMEwiki/wiki/Survey-Support)
 
+**DIME Resources**
+* [DIME Wiki](http://dimewiki.worldbank.org)
+* [DIME Analytics Newsletter](https://tinyletter.com/dimeweekly)
+* [Analytics Presentations](https://showcase.dropbox.com/s/DIME-Analytics-Presentations-wa5moBAarqi6Jum3s36aZ)
+* [Best Practice Guides](https://showcase.dropbox.com/s/DIME-Best-Practices-Training-FG2MFPveB6kA57Ui3gIwL)
+
 **GitHub Repositories**
 * [World Bank GitHub](http://www.github.com/worldbank)
     * [GitHub Setup](https://github.com/worldbank/DIMEwiki/wiki/GitHub-set-up#1-create-a-github-account)
@@ -17,12 +23,6 @@
 * [WB Stata GitHub](https://worldbank.github.io/stata/)
 * [DIA Toolkit](https://worldbank.github.io/DIA-toolkit/)
 * [LaTeX Templates](https://github.com/worldbank/DIME-LaTeX-Templates)
-
-**DIME Resources**
-* [DIME Wiki](http://dimewiki.worldbank.org)
-* [DIME Analytics Newsletter](https://tinyletter.com/dimeweekly)
-* [Analytics Presentations](https://showcase.dropbox.com/s/DIME-Analytics-Presentations-wa5moBAarqi6Jum3s36aZ)
-* [Best Practice Guides](https://showcase.dropbox.com/s/DIME-Best-Practices-Training-FG2MFPveB6kA57Ui3gIwL)
 
 **External Resources**
 * [Stata Cheat Sheets](https://geocenter.github.io/StataTraining/portfolio/01_resource/)
