@@ -3,6 +3,7 @@
 **Internal Services**
 * [DIME Hiring Test](https://github.com/worldbank/DIMEwiki/wiki/STC-Hiring-Support)
 * [New Hire Quick Start](https://github.com/worldbank/DIMEwiki/wiki/New-Hire-Quick-Start-Guide)
+* [RA/FC/intern Slack](http://bit.ly/dimeslack)
 * [Pre-Publication Code Review](https://github.com/worldbank/DIMEwiki/wiki/Code-Review) 
 * [Peer Code Review](https://github.com/worldbank/DIMEwiki/wiki/Peer-Code-Review) 
 * [Trainings](https://github.com/worldbank/DIMEwiki/wiki/Trainings)
@@ -20,7 +21,6 @@
 **DIME Resources**
 * [DIME Wiki](http://dimewiki.worldbank.org)
 * [DIME Analytics Newsletter](https://tinyletter.com/dimeweekly)
-* [RA/FC/intern Slack](http://bit.ly/dimeslack)
 * [Analytics Presentations](https://showcase.dropbox.com/s/DIME-Analytics-Presentations-wa5moBAarqi6Jum3s36aZ)
 * [Best Practice Guides](https://showcase.dropbox.com/s/DIME-Best-Practices-Training-FG2MFPveB6kA57Ui3gIwL)
 
