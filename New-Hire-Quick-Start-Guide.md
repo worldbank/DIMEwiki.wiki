@@ -10,10 +10,10 @@ New hires should complete the following:
 1. Ask for help!
 1. Create a GitHub account and join the GitHub group ([instructions](https://github.com/worldbank/DIMEwiki/wiki/GitHub-set-up#1-create-a-github-account))
 1. Type "strequest" into the browser window on your Bank computer for the payment process (ask for help if needed - you will not get paid automatically!) This is called a "FURL" and it's a shortcode for internal resources. Others are:
-    1. myspam
-    1. travel
-    1. eservicesnew
-    1. furl
+    * myspam
+    * travel
+    * eservicesnew
+    * furl
 1. Ask for help!
 1. Google "world bank webmail" on your personal computer to find the external webmail login 
     1. You need an RSA token to access this – ask about submitting a request to GRASS
