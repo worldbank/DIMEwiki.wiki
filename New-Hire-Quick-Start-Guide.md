@@ -17,6 +17,7 @@ New hires should complete the following:
 1. Ask for help!
 1. Google "world bank webmail" on your personal computer to find the external webmail login 
     * You need an RSA token to access this – ask about submitting a request to GRASS
+    * You may also be able to access your account through a persona copy of Outlook
 1. Find out if you are expected to travel for work at any time. If so, apply for an LP passport
 1. Other on-site resources:
     * Credit Union
