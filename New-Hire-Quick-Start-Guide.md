@@ -16,13 +16,13 @@ New hires should complete the following:
     * furl
 1. Ask for help!
 1. Google "world bank webmail" on your personal computer to find the external webmail login 
-    1. You need an RSA token to access this – ask about submitting a request to GRASS
+    * You need an RSA token to access this – ask about submitting a request to GRASS
 1. Find out if you are expected to travel for work at any time. If so, apply for an LP passport
 1. Other on-site resources:
-    1. Credit Union
-    1. Gym
-    1. Passport photos
-    1. Business cards
-    1. Mail center with great international rates
-    1. Library
-    1. Health clinic/travel vaccines
+    * Credit Union
+    * Gym
+    * Passport photos
+    * Business cards
+    * Mail center with great international rates
+    * Library
+    * Health clinic/travel vaccines
