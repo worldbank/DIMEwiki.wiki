@@ -28,7 +28,7 @@
 * [Stata Cheat Sheets](https://geocenter.github.io/StataTraining/portfolio/01_resource/)
 * [J-PAL/IPA Resources](https://www.povertyactionlab.org/research-resources)
 * [Data Visualization Intro](http://socviz.co)
-* [IE in Practice](http://www.worldbank.org/en/programs/sief-trust-fund/publication/impact-evaluation-in-practice)
+* [IE in Practice Book](http://www.worldbank.org/en/programs/sief-trust-fund/publication/impact-evaluation-in-practice)
 * [SSC Stata Commands](https://ideas.repec.org/s/boc/bocode.html)
 * [UCLA Stata Tutorials](https://stats.idre.ucla.edu/stata/modules/)
     * [UCLA Visual Library](https://stats.idre.ucla.edu/stata/modules/graph8/twoway/)
