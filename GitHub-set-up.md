@@ -10,7 +10,7 @@ You can also use any other Git software of your preference that can be connected
 
 #### 3. Join the World Bank GitHub group
 
-Fill the [GitHub pilot MOU](https://www.dropbox.com/s/l4b7rrd2s6540m1/Request%20to%20join%20World%20Bank%20GitHub%20group.msg?dl=0?dl=0) and send it to the GitHub team. They will add you to the group.
+Fill the [GitHub pilot MOU](https://www.dropbox.com/s/l4b7rrd2s6540m1/Request%20to%20join%20World%20Bank%20GitHub%20group.msg?dl=0?dl=0) and send it to the GitHub team (github@worldbank.org). They will add you to the group.
 
 #### 4. Create your repositories
 
