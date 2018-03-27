@@ -5,7 +5,7 @@
 # How to Administer the Hiring Test
 
 To have DIME Analytics review technical qualifications for your candidates:
-1. On the date set for each candidate's Stata test, send them [this e-mail](https://www.dropbox.com/s/d8ijzffm71wtjo8/StataTestEmail.txt?dl=0) and [this attachment](https://www.dropbox.com/s/nwngaqv7w9q93eo/DIME%20Stata%20PreTest.pdf?dl=0).
+1. On the date set for each candidate's Stata test, send them [this e-mail](https://www.dropbox.com/s/d8ijzffm71wtjo8/StataTestEmail.txt?dl=0) and [this attachment](https://www.dropbox.com/s/k548i5npung9ixu/DIME%20Stata%20PreTest.pdf?dl=0).
 1. NOTE: The default instructions ask RAs to complete an advanced randomization task in Stata, and FCs to begin a SurveyCTO coding assessment. If for any reason you want to do something different, please let the applicant know which task they should complete.
 1. Create a new, empty, top-level Dropbox folder called [Your Name Project Mon YYYY], such as "Benjamin Daniels Rwanda Oct 2017".
 1. As the candidates return materials to you, place them in that Dropbox folder and save each candidate's solutions in a subfolder with their name as the title.
