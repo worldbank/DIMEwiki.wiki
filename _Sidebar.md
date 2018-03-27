@@ -9,7 +9,7 @@
 * [Trainings](https://github.com/worldbank/DIMEwiki/wiki/Trainings)
 * [Survey Support](https://github.com/worldbank/DIMEwiki/wiki/Survey-Support)
 
-**DIME Resources**
+**DIME Public Resources**
 * [DIME Wiki](http://dimewiki.worldbank.org)
 * [DIME Analytics Newsletter](https://tinyletter.com/dimeweekly)
 * [Analytics Presentations](https://showcase.dropbox.com/s/DIME-Analytics-Presentations-wa5moBAarqi6Jum3s36aZ)
