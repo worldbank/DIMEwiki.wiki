@@ -20,7 +20,6 @@
 * [ietoolkit](https://worldbank.github.io/ietoolkit/)
 * [Stata Visual Library](https://worldbank.github.io/Stata-IE-Visual-Library/)
 * [WB Stata GitHub](https://worldbank.github.io/stata/)
-* [DIA Toolkit](https://worldbank.github.io/DIA-toolkit/)
 * [LaTeX Templates](https://github.com/worldbank/DIME-LaTeX-Templates)
 
 **External Resources**
