@@ -1,7 +1,6 @@
 [Home](https://github.com/worldbank/DIMEwiki/wiki)
 
 **DIME Internal Services**
-* [DIME Hiring Test](https://github.com/worldbank/DIMEwiki/wiki/STC-Hiring-Support)
 * [New Hire Quick Start](https://github.com/worldbank/DIMEwiki/wiki/New-Hire-Quick-Start-Guide)
 * [RA/FC/intern Slack](http://bit.ly/dimeslack)
 * [Pre-Publication Code Review](https://github.com/worldbank/DIMEwiki/wiki/Code-Review) 
