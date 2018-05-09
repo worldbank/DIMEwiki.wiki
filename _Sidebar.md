@@ -23,6 +23,7 @@
 * [LaTeX Templates](https://github.com/worldbank/DIME-LaTeX-Templates)
 
 **External Resources**
+* [Exporting Tables](http://ageconsearch.umn.edu/bitstream/122600/2/sjart_dm0037.pdf)
 * [Stata Cheat Sheets](https://geocenter.github.io/StataTraining/portfolio/01_resource/)
 * [J-PAL/IPA Resources](https://www.povertyactionlab.org/research-resources)
 * [Data Visualization Intro](http://socviz.co)
