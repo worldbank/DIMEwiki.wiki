@@ -16,12 +16,12 @@
 * [Best Practice Guides](https://showcase.dropbox.com/s/DIME-Best-Practices-Training-FG2MFPveB6kA57Ui3gIwL)
 
 **GitHub Repositories**
-* [World Bank GitHub](http://www.github.com/worldbank)
-    * [GitHub Setup](https://github.com/worldbank/DIMEwiki/wiki/World-Bank-GitHub-Setup-Instructions)
-* [ietoolkit](https://worldbank.github.io/ietoolkit/)
-* [Stata Visual Library](https://worldbank.github.io/Stata-IE-Visual-Library/)
-* [WB Stata GitHub](https://worldbank.github.io/stata/)
-* [LaTeX Templates](https://github.com/worldbank/DIME-LaTeX-Templates)
+* [GitHub Setup](https://github.com/worldbank/DIMEwiki/wiki/World-Bank-GitHub-Setup-Instructions)
+* [World Bank GitHub](http://www.github.com/worldbank) 
+    * [ietoolkit](https://worldbank.github.io/ietoolkit/)
+    * [Stata Visual Library](https://worldbank.github.io/Stata-IE-Visual-Library/)
+    * [WB Stata GitHub](https://worldbank.github.io/stata/)
+    * [LaTeX Templates](https://github.com/worldbank/DIME-LaTeX-Templates)
 
 **External Resources**
 * [Exporting Tables](http://ageconsearch.umn.edu/bitstream/122600/2/sjart_dm0037.pdf)
