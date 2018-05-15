@@ -2,6 +2,7 @@ New hires should complete the following:
 
 1. Bookmark the main page ([bit.ly/dimeanalytics](bit.ly/dimeanalytics))
 1. Get a World Bank email account and seating assignment from Mrijan
+1. Get an access token set up so that you can access payroll, SurveyCTO, and webmail from outside the building.
 1. Schedule an onboarding and code review with Ben and Luiza
 1. Get any software you need (Stata, R, GIS, etc) on your Bank or personal computer
 1. Request to join the DIME Slack channel ([bit.ly/dimeslack](bit.ly/dimeslack))
@@ -16,7 +17,6 @@ New hires should complete the following:
     * furl
 1. Ask for help!
 1. Google "world bank webmail" on your personal computer to find the external webmail login 
-    * You need an RSA token to access this – ask about submitting a request to GRASS
     * You may also be able to access your account through a personal copy of Outlook
 1. Find out if you are expected to travel for work at any time. If so, apply for an LP passport
 1. Other on-site resources:
