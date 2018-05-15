@@ -17,7 +17,7 @@
 
 **GitHub Repositories**
 * [World Bank GitHub](http://www.github.com/worldbank)
-    * [GitHub Setup](https://github.com/worldbank/DIMEwiki/wiki/GitHub-set-up#1-create-a-github-account)
+    * [GitHub Setup](https://github.com/worldbank/DIMEwiki/wiki/World-Bank-GitHub-Setup-Instructions)
 * [ietoolkit](https://worldbank.github.io/ietoolkit/)
 * [Stata Visual Library](https://worldbank.github.io/Stata-IE-Visual-Library/)
 * [WB Stata GitHub](https://worldbank.github.io/stata/)
