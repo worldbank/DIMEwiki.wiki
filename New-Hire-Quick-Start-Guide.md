@@ -1,4 +1,4 @@
-New hires should complete the following:
+#### New hires should complete the following:
 
 1. Bookmark the main page ([bit.ly/dimeanalytics](bit.ly/dimeanalytics))
 1. Get a World Bank email account and seating assignment from Mrijan
