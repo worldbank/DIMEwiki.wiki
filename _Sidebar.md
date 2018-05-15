@@ -2,6 +2,7 @@
 
 **DIME Internal Services**
 * [New Hire Quick Start](https://github.com/worldbank/DIMEwiki/wiki/New-Hire-Quick-Start-Guide)
+* [WBG SurveyCTO Documentation](https://showcase.dropbox.com/s/WBG-SurveyCTO-Documentation-HZN82ovmFR0hpnnsLYdns)
 * [RA/FC/intern Slack](http://bit.ly/dimeslack)
 * [Pre-Publication Code Review](https://github.com/worldbank/DIMEwiki/wiki/Code-Review) 
 * [Peer Code Review](https://github.com/worldbank/DIMEwiki/wiki/Peer-Code-Review) 
