@@ -29,6 +29,7 @@
 * [Stata Cheat Sheets](https://geocenter.github.io/StataTraining/portfolio/01_resource/)
 * [J-PAL/IPA Resources](https://www.povertyactionlab.org/research-resources)
 * [Data Visualization Intro](http://socviz.co)
+* [Stata Graphics Guide](https://www.ucm.es/data/cont/docs/430-2015-06-22-Mitchell(2004),%20A%20Visual%20Guide%20to%20Stata%20Graphics.pdf)
 * [FT Chart Doctor](http://ft.com/vocabulary)
 * [IE in Practice Book](http://www.worldbank.org/en/programs/sief-trust-fund/publication/impact-evaluation-in-practice)
 * [SSC Stata Commands](https://ideas.repec.org/s/boc/bocode.html)
