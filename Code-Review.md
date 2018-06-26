@@ -43,7 +43,7 @@ DIME Analytics will edit *only* the top-level directory global in the master do-
        global projectfolder "/Users/bbdaniels/GitHub/dime-msie-track2-solutions/"
    }
 ```
-The order of the outputted tables and figures should be obvious from the way they are named and organized. The Analytics Team will return to you a list of reproducibility if any occur, as well as general (major and minor) suggestions for code improvements and places where existing programs can save time and effort for your future work, just as in a peer review.
+The order of the outputted tables and figures should be obvious from the way they are named and organized. The Analytics Team will return to you a list of reproducibility issues if any occur, as well as general (major and minor) suggestions for code improvements and places where existing programs can save time and effort for your future work, just as in a peer review.
 
 ## Public Release
 
