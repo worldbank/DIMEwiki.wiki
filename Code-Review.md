@@ -6,10 +6,10 @@ When you submit a working paper for internal review, DIME Analytics will support
 
 1. The working paper submission, including tables and figures
 1. The directory that reproduces the results exactly, including:
-    1. The master do-file
-    1. All dofiles required to produce results
-    1. The data required to produce the results
-    1. The TeX file that compiles the tables and figures (if applicable) 
+    - The master do-file
+    - All dofiles required to produce results
+    - The data required to produce the results
+    - The TeX file that compiles the tables and figures (if applicable) 
 
 ## Review Requirements
 
