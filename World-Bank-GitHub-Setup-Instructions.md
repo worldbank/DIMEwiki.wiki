@@ -10,7 +10,26 @@ DIME team members can join the World Bank GitHub group, which allows the creatio
 
 #### 3. Join the World Bank GitHub group
 
-- Complete the [GitHub pilot MOU](https://www.dropbox.com/s/l4b7rrd2s6540m1/Request%20to%20join%20World%20Bank%20GitHub%20group.msg?dl=0?dl=0) and send it to the GitHub team (github@worldbank.org). They will add you to the group.
+- Complete the GitHub pilot MOU belowand send it to the GitHub team (github@worldbank.org) with the subject line "Request to Join World Bank GitHub Group - [YOUR NAME]". They will add you to the group.
+
+```
+World Bank Group Staff Github.com Pilot MOU:
+
+I am aware that I am requesting access to the World Bank Group's GitHub.com group and any associated public and private repositories within that group.
+I am aware that GitHub.com is an open source platform and that potentially any data uploaded could become available to the public.
+I am aware that private repositories should be for working drafts of non-sensitive information only that are not yet ready for public viewing.
+I agree not to post any confidential or sensitive information on any public or private GitHub.com repository.
+I agree not to make public any repository without first consulting github@worldbank.org, and following any procedures then suggested.
+I agree that I will comply with all relevant copyright laws and will not post copyrighted material to which I do not have release to do so.
+I agree to maintain backups of any data I upload into a repository locally, and that these are updated at least once a month while the project is still active.
+I agree that upon my departure of World Bank Group employment that I will remove any associated worldbank.org email addresses associated with my account, and notify github@worldbank.org of my departure.
+I agree that I will keep my password secure; I will not share the user account with others and will not delegate administrative capabilities to non-World Bank Group staff.
+I certify that I have read all the above and agree to the World Bank Group’s rules for accessing its GitHub.com repositories.
+
+Name:
+
+Github account name:
+```
 
 #### 4. Create your repositories
 
