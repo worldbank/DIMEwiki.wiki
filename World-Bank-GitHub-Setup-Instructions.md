@@ -42,6 +42,8 @@ Manager's Name:
 
 - Click `Clone or download` on your repo's main page, then `Open in Desktop` and `Allow`. It's best practice to have your GitHub folder on your local computer, not in Dropbox, and sync changes using GitHub. If you insist on having this folder on Dropbox, please get in touch with the Data Coordinators to discuss the details on how to do it.
 
+- [This presentation](https://www.dropbox.com/s/mvf895eofw0ok3o/Git.pdf?raw=1) gives full details on how to sync a Git repo for the first time. 
+
 #### 6. Configure .gitignore
 
 - .gitignore tells GitHub desktop which files in your local computer should be pushed to the cloud. You can find a template .gitignore [here](https://github.com/worldbank/DIMEwiki/blob/master/Topics/GitHub/gitignore_template.txt). Download it and save it in your repository's folder under the name `.gitignore`, _not_ gitignore.txt. This template assumes your repository has the folder structure created by `iefolder`, but you can adapt it.
