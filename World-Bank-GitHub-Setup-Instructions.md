@@ -14,7 +14,7 @@ DIME team members can join the World Bank GitHub group, which allows the creatio
 
 #### 4. Create your repositories
 
-- To create a repo in the World Bank GitHub group, send the following email to your manager and to `github@worldbank.org` with the subject line "Approval Required: Create GitHub Repository [NAME]".
+- To create a repo in the World Bank GitHub group, send the following email to your manager and to github@worldbank.org with the subject line "Approval Required: Create GitHub Repository [NAME]".
 
 ```
 Hi [MANAGER], can you please approve the following request for GitHub repository creation:
