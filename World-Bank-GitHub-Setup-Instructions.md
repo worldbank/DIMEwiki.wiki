@@ -2,7 +2,7 @@ DIME team members can join the World Bank GitHub group, which allows the creatio
 
 #### 1. Create a GitHub account
 
-- If you do not already have a GitHub account, open one at [this link](https://github.com/join?source=header-home). You don't need to use you World Bank e-mail and you can use an account you already have as a member of this group.
+- If you do not already have a GitHub account, open one at [this link](https://github.com/join?source=header-home). You don't need to use your World Bank e-mail and you can use an account you already have as a member of this group.
 
 #### 2. Set up [GitHub Desktop](https://desktop.github.com/)
 
