@@ -14,7 +14,25 @@ DIME team members can join the World Bank GitHub group, which allows the creatio
 
 #### 4. Create your repositories
 
-- To create a repo in the World Bank GitHub group, fill [this form](https://www.dropbox.com/s/af8mq4bhftusdef/Request%20to%20create%20new%20repository.msg?dl=0) and send it to Arianna and the GitHub team, with the subject line: "Approval Required: Create GitHub repo "`REPONAME`". The GitHub team will contact you with details about the repository creation. 
+- To create a repo in the World Bank GitHub group, send the following email to your manager and to `github@worldbank.org` with the subject line "Approval Required: Create GitHub Repository [NAME]".
+
+```
+Hi [MANAGER], can you please approve the following request for GitHub repository creation:
+ 
+Repository Name:
+
+Repository Description/Purpose: 
+
+Team Name: 
+
+Team Maintainer: 
+
+I am aware that my employee named above as "Team Maintainer" is requesting creation of a code repository in the World Bank Group's Github.com site, for the purpose described above. This site allows for the publishing and public consumption of reproducible research and code. I agree that I have read the rules applicable to such access and agree to assist in upholding them to the best of my ability.
+
+Manager's Name: 
+```
+
+- The manager should reply to the email with a confirmation of approval and the GitHub team will then notify you when the repository is open.
 
 - Repositories are private by default. If your repository will contain research code that is not ready to be shared with the world (e.g. data cleaning, exploratory analysis), you'll probably want to keep it that way.
 
